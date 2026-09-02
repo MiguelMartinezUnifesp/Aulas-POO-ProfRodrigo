@@ -1,0 +1,11 @@
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\bin\Debug\WindowsFormsApp222222222.exe.config
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\bin\Debug\WindowsFormsApp222222222.exe
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\bin\Debug\WindowsFormsApp222222222.pdb
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.Form1.resources
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.Properties.Resources.resources
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.csproj.GenerateResource.cache
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.exe
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.pdb
+C:\Users\aluno\source\repos\WindowsFormsApp222222222\WindowsFormsApp222222222\obj\Debug\WindowsFormsApp222222222.exe.config
