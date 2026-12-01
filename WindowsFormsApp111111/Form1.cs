@@ -19,7 +19,6 @@ namespace WindowsFormsApp111111
         public Form1()
         {
             InitializeComponent();
-            minhaEstrela.BackgroundImage = Image.FromFile("C:\\Users\\aluno\\Downloads\\pngtree-gold-star-symbol-png-image_13130484.png");
             minhaEstrela.BackgroundImageLayout = ImageLayout.Stretch;
             Point pos = new Point(posX, posY);
             minhaEstrela.Location = pos;

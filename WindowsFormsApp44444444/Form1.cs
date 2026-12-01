@@ -42,7 +42,7 @@ namespace WindowsFormsApp44444444
 
             timer1.Start();
 
-            pictureBox2.BackgroundImage = Image.FromFile("C:\\Users\\aluno\\Pictures\\Screenshots\\Captura de tela 2026-09-04 194456.png");
+            pictureBox2.BackgroundImage = Properties.Resources.Captura_de_tela_2026_09_04_194203;
             pictureBox2.BackgroundImageLayout = ImageLayout.Stretch;
 
             velX = Convert.ToDouble(textBox1.Text);

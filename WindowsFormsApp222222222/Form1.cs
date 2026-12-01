@@ -20,21 +20,25 @@ namespace WindowsFormsApp222222222
 
         Image img1;
         Image img2;
+        Image safeImage;
+        Image lostImage;
         public Form1()
         {
             InitializeComponent();
 
-            pictureBox1.BackgroundImage = Image.FromFile("C:\\Users\\aluno\\Downloads\\2c0f91d9.png");
-            timer1.Interval = 10;
+            img1 = SystemIcons.Information.ToBitmap();
+            img2 = SystemIcons.Question.ToBitmap();
+            safeImage = SystemIcons.Exclamation.ToBitmap();
+            lostImage = SystemIcons.Error.ToBitmap();
 
-            img1 = Image.FromFile("C:\\Users\\aluno\\Downloads\\2c0f91d9.png");
-            img2 = Image.FromFile("C:\\Users\\aluno\\Downloads\\20a58ddb5d2d0bf9f10c39d968425fc1.png");
+            pictureBox1.BackgroundImage = img1;
+            timer1.Interval = 10;
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
             timer1.Start();
-            pictureBox1.BackgroundImage = Image.FromFile("C:\\Users\\aluno\\Downloads\\2c0f91d9.png");
+            pictureBox1.BackgroundImage = img1;
 
             current = 0;
 
@@ -52,13 +56,13 @@ namespace WindowsFormsApp222222222
 
                 if (isFirstImage == true && radioButton1.Checked || isFirstImage == false && radioButton2.Checked)
                 {
-                    pictureBox1.BackgroundImage = Image.FromFile("C:\\Users\\aluno\\Downloads\\Sad-Face-PNG-Images-HD.png");
+                    pictureBox1.BackgroundImage = safeImage;
 
                     MessageBox.Show("Que Pena, dessa vez você não perdeu sua alma, tente novamente!");
                 }
                 else
                 {
-                    pictureBox1.BackgroundImage = Image.FromFile("C:\\Users\\aluno\\Downloads\\demon_PNG36.png");
+                    pictureBox1.BackgroundImage = lostImage;
 
                     MessageBox.Show("Hahahahaha você perdeu sua alma, não consegue mais jogar");
                 }

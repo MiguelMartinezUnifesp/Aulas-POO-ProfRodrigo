@@ -43,7 +43,7 @@
             // minhaEstrela
             // 
             this.minhaEstrela.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.minhaEstrela.ImageLocation = "C:\\Users\\aluno\\Downloads\\pngtree-gold-star-symbol-png-image_13130484.png";
+            this.minhaEstrela.BackgroundImage = global::WindowsFormsApp111111.Properties.Resources.pngtree_gold_star_symbol_png_image_13130484;
             this.minhaEstrela.Location = new System.Drawing.Point(61, 39);
             this.minhaEstrela.Name = "minhaEstrela";
             this.minhaEstrela.Size = new System.Drawing.Size(165, 125);
