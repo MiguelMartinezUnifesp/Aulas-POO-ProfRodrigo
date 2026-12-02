@@ -1,0 +1,38 @@
+name: Build Windows Forms Apps
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - WindowsFormsApp111111
+          - WindowsFormsApp222222222
+          - WindowsFormsApp333333
+          - WindowsFormsApp44444444
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: microsoft/setup-msbuild@v2
+
+      - name: Build project
+        run: msbuild "${{ matrix.project }}/${{ matrix.project }}.csproj" /restore /p:Configuration=Release /p:Platform=AnyCPU
+
+      - name: Upload executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.project }}
+          path: ${{ matrix.project }}/bin/Release/
+          if-no-files-found: error
+          
